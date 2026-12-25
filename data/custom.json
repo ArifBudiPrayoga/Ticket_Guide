@@ -5,7 +5,9 @@
    "cid": "g1",
    "cat": "mob",
    "title": "Fixing Profile",
-   "jenis": ["Gagal Reaktivasi Prabayar"],
+   "jenis": [
+    "Gagal Reaktivasi Prabayar"
+   ],
    "reason": [],
    "tpl": [
     "Dear rekan,",
@@ -24,6 +26,33 @@
     "Pencarian lanjutan :",
     "Change DSC :",
     "Detail keluhan pelanggan : pelanggan ganti kartu hilang dan tidak bisa dilakukan pencetakan kartu, status aktif tetapi pada menu pencarian lanjutan berstatus inaktif, pada menu LOENA tidak ditemukan adanya tunggakan paket darurat dan LOENA berstatus blok."
+   ]
+  },
+  {
+   "cid": "g2",
+   "cat": "mob",
+   "title": "Available - Prepaid post to pre lebih dari 180 Hari",
+   "jenis": [
+    "Gagal reaktivasi Prepaid"
+   ],
+   "reason": [],
+   "tpl": [
+    "Dear rekan, mohon bantuannya ubah ke prepaid",
+    "Asal GraPARI :",
+    "INT FOS :",
+    "MSISDN :",
+    "Nama Pelanggan :",
+    "FA ID :",
+    "Status MSISDN : AVAILABLE",
+    "Tanggal Cease :",
+    "#PosttoPrediatas180hari",
+    "FA ID sudah lunas (bukti) :",
+    "Cek Remedy AO : nomor sudah tidak aktif di TC (bukti) :",
+    "Sudah dibantu CFB - Reactivation Prepaid (for No Record Found) dengan ID Remedy [isi ID], sudah menunggu 1x24 jam namun masih AVAILABLE",
+    "Cek CR2 untuk cek MSISDN Quarantine namun tidak ada hasil dari Remedy AO maupun email (bukti) :",
+    "Mohon dibantu pengecekan CR2, jika MSISDN Quarantine maka akan kami lampirkan BA Quarantine.",
+    "Mohon dibantu proses migrasi post to pre",
+    "Terima kasih"
    ]
   }
  ],
