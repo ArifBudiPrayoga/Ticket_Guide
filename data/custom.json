@@ -1,5 +1,31 @@
 {
  "cats": [],
- "items": [],
+ "items": [
+  {
+   "cid": "g1",
+   "cat": "mob",
+   "title": "Fixing Profile",
+   "jenis": ["Gagal Reaktivasi Prabayar"],
+   "reason": [],
+   "tpl": [
+    "Dear rekan,",
+    "Mohon bantuan fixing profil berikut",
+    "MSISDN pelanggan :",
+    "Nama pelanggan :",
+    "NIK :",
+    "No. KK :",
+    "CP :",
+    "Tanggal kejadian :",
+    "Hasil pengecekan pada aplikasi LOENA :",
+    "Dashboard LOENA :",
+    "Detail tagihan LOENA :",
+    "Dashboard DSC :",
+    "Status DSC :",
+    "Pencarian lanjutan :",
+    "Change DSC :",
+    "Detail keluhan pelanggan : pelanggan ganti kartu hilang dan tidak bisa dilakukan pencetakan kartu, status aktif tetapi pada menu pencarian lanjutan berstatus inaktif, pada menu LOENA tidak ditemukan adanya tunggakan paket darurat dan LOENA berstatus blok."
+   ]
+  }
+ ],
  "kip": []
 }
